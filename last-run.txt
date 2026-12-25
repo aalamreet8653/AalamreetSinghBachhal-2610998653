@@ -1,0 +1,46 @@
+PASS | regression: hero orbit, 4 floaters, 8 map nodes, palette present | 
+PASS | local images load (naturalWidth>0) | 
+PASS | palette: Ctrl+K opens, focus in input, background inert | 
+PASS | palette: search "13" -> Enter opens Lab 13-16 | live region: 1 results
+PASS | palette: Escape closes, focus returns to opener, inert removed | 
+PASS | palette: theme command toggles data-theme | 
+PASS | progress: fresh state is all Not started, nothing auto-counted on load | 
+PASS | progress: hero "View all experiments" link does not count as opening | 
+PASS | progress: opening an experiment auto-marks Practising (no extra click) | 
+PASS | progress: viewing all 5 sections auto-marks Completed; ticks, top bar, persistence | 
+PASS | map: Next-up bar suggests first unfinished experiment and opens it; 8 Open cues | 
+PASS | progress: manual override still works; Not started clears viewed marks | 
+PASS | progress: reset clears progress + viewed marks, keeps theme | 
+PASS | logo is plain text, not a hyperlink | 
+PASS | module 1: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 2: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 3: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 4: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 5: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 6: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 7: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | module 8: lab tab renders demo + code + copy | copy button says: Copied!
+PASS | Lab1-2: real GET under sub-path, 200, measured size 215, URL has /lab-practical-repo/ | Request   : GET http://127.0.0.1:8123/lab-practical-repo/data/sample-response.json ;   content-type: application/json
+PASS | Lab1-2: 404 case + POST labelled simulation | 
+PASS | Lab3-6: blog image (local SVG) loads, alt present, semantic tags | 
+PASS | Lab7-10: form native validation blocks empty, passes valid | preview height 640px
+PASS | Lab11-12: real external.css <link> loads and cascade resolved by browser | 
+PASS | Lab13-16: box model measured values update (content-box 242 -> border-box 200) | 
+PASS | Lab17-20: flex controls change containers; widths 375/768 real; burger aria-expanded | 
+PASS | Lab21-26: playground CSS present, spinner animates | 
+PASS | Lab27-30: Bootstrap 5.3.8 link has integrity + crossorigin; offline notice shown if CDN unreachable | notice text: "Bootstrap CSS did not load (offline or CDN blocked). The res"
+PASS | reduced motion: playground animations removed but controls still work | 
+PASS | no horizontal overflow @320 | 
+PASS | no horizontal overflow @360 | 
+PASS | no horizontal overflow @390 | 
+PASS | no horizontal overflow @430 | 
+PASS | no horizontal overflow @768 | 
+PASS | no horizontal overflow @1024 | 
+PASS | no horizontal overflow @1280 | 
+PASS | no horizontal overflow @1440 | 
+PASS | mobile nav @390: burger, aria-expanded, link closes, Escape closes | 
+
+CONSOLE ERRORS (non-CDN): []
+CONSOLE ERRORS (CDN/404-demo noise): 4
+BAD/FAILED REQUESTS: ["FAILED https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css","404 http://127.0.0.1:8123/lab-practical-repo/data/missing.json"]
+PASS 41 FAIL 0

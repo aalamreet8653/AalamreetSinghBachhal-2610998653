@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAB PRACTICAL | Introduction to Web Technologies | Aalamreet Singh Bachhal</title>
+<meta name="description" content="Interactive Web Technologies lab practical (Labs 1-30) by Aalamreet Singh Bachhal, Chitkara University: HTTP, HTML, CSS, Flexbox, animations, Bootstrap and GitHub Pages.">
+<meta name="author" content="Aalamreet Singh Bachhal">
+<meta property="og:title" content="LAB PRACTICAL | Introduction to Web Technologies">
+<meta property="og:description" content="An interactive developer lab covering Labs 1-30.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<a class="skip" href="#lab">Skip to workspace</a>
+<header class="top">
+  <div class="logo"><img src="favicon.svg" alt="" width="28" height="28"><span>LAB PRACTICAL</span></div>
+  <button class="btn ghost" id="palBtn" aria-haspopup="dialog" aria-label="Open command palette">Search <kbd id="kb">Ctrl K</kbd></button>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><span class="bars" aria-hidden="true"></span></button>
+  <nav id="mainNav" aria-label="Main"><a href="#home">Home</a><a href="#map">Lab map</a><a href="#lab">Workspace</a><a href="#progress">Progress</a><a href="#profile">Profile</a></nav>
+  <div class="tprog" aria-hidden="true"><i id="tbar"></i></div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+  <span class="fl f1" aria-hidden="true">&lt;header&gt;</span><span class="fl f2" aria-hidden="true">display:flex;</span><span class="fl f3" aria-hidden="true">GET / 200 OK</span><span class="fl f4" aria-hidden="true">.col-md-6</span>
+  <div class="hero-in">
+    <p class="chip"><span class="dot"></span> Static lab, runs fully in your browser</p>
+    <h1 class="h1"><span style="--d:.05s">Explore.</span> <span style="--d:.2s">Build.</span> <span style="--d:.35s">Experiment.</span></h1>
+    <p class="sub"><strong>LAB PRACTICAL</strong> &middot; Introduction to Web Technologies<br>Aalamreet Singh Bachhal &middot; Chitkara University</p>
+    <div class="cta"><a class="btn pri" href="#map">Start exploring</a><a class="btn" href="#lab" data-open="1">View all experiments</a></div>
+    <dl class="stats"><div><dt>Experiment groups</dt><dd data-count="8">0</dd></div><div><dt>Labs covered</dt><dd data-count="30">0</dd></div><div><dt>Live demos</dt><dd data-count="8">0</dd></div></dl>
+  </div>
+  <a class="scroll" href="#map" aria-label="Scroll to lab map"><span></span></a>
+</section>
+
+<section id="map" class="sec"><h2 class="rv">Interactive lab map</h2><p class="lead rv">Eight stations, Labs 1&ndash;30. Click any station to open its experiment. Your progress is tracked automatically as you read.</p>
+  <div class="next rv"><p id="nextTxt" role="status"></p><button class="btn pri sm" id="nextBtn"></button></div><div class="map" id="map-nodes"></div></section>
+
+<section id="lab" class="sec"><h2 class="rv">Experiment workspace</h2>
+  <div class="ws rv"><aside class="side" id="side" aria-label="Experiments"></aside>
+  <article class="wmain" id="wmain" aria-live="polite"></article></div>
+</section>
+
+<section id="progress" class="sec"><h2 class="rv">My study progress</h2>
+  <div class="prog rv"><div class="ring" id="ring"><b id="pct">0%</b></div>
+  <div><p id="ptxt" class="lead"></p><div class="bar-o"><div class="bar-i" id="pbar"></div></div>
+  <p class="note">Progress updates by itself: opening an experiment marks it <b>Practising</b>, and viewing all five of its sections (Aim, Theory, Procedure, Code and output, Observations) marks it <b>Completed</b>. It is saved only in this browser (localStorage) and is not sent anywhere.</p>
+  <button class="btn" id="reset">Reset progress</button></div></div>
+</section>
+
+<section id="profile" class="sec"><h2 class="rv">Student</h2>
+  <div class="card prof rv"><img src="assets/profile.jpg" width="96" height="96" alt="Portrait of Aalamreet Singh Bachhal">
+  <div><h3>Aalamreet Singh Bachhal</h3><p>Chitkara University, Punjab, India<br>B.E. Computer Science &amp; Engineering, AI &amp; Future Technologies</p><p class="note">Subject: Introduction to Web Technologies</p></div></div>
+</section>
+</main>
+<footer class="foot"><p>LAB PRACTICAL &copy; 2026 Aalamreet Singh Bachhal &middot; Chitkara University. Built with HTML, CSS and vanilla JavaScript.</p><p class="note">Module 08 loads Bootstrap 5.3 from the jsDelivr CDN, so it needs an internet connection.</p></footer>
+<button id="up" class="up" aria-label="Back to top">&uarr;</button>
+
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+  <div class="pal-in"><input id="pq" type="text" role="combobox" aria-expanded="true" aria-controls="pl" aria-autocomplete="list" placeholder="Search experiments, sections, theme..." aria-label="Search commands" autocomplete="off"><ul id="pl" role="listbox" aria-label="Results"></ul><p class="sr" id="pst" role="status"></p><p class="note">&uarr;&darr; navigate &middot; Enter select &middot; Esc close</p></div>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

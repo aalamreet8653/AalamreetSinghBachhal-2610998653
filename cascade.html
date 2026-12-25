@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS cascade demo</title>
+
+<!-- 1. EXTERNAL CSS: a separate file -->
+<link id="ext" rel="stylesheet" href="external.css">
+
+<!-- 2. INTERNAL CSS: a <style> block, placed AFTER the link -->
+<style id="int">
+  body  { background: #11151d; font: 22px system-ui; padding: 16px; }
+  .note { color: gold; }                 /* same specificity as external .note, later in source: wins that tie */
+  .urgent { color: #c5f36b !important; } /* !important beats normal declarations */
+</style>
+</head>
+<body>
+<!-- 3. INLINE CSS: the style attribute (specificity 1,0,0,0) -->
+<p id="msg" class="note" style="color: orange">Which colour wins?</p>
+<script src="report.js"></script>
+</body>
+</html>
