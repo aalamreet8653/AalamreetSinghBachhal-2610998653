@@ -1,0 +1,6 @@
+{
+  "lab": "1-2",
+  "message": "Hello from a static JSON file. Open DevTools > Network to inspect this GET request.",
+  "student": "Aalamreet Singh Bachhal",
+  "served_by": "static file hosting (no backend code)"
+}

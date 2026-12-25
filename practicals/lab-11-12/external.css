@@ -1,0 +1,4 @@
+/* external.css - loaded by cascade.html with <link rel="stylesheet" href="external.css"> */
+p     { color: #ff5d73; }   /* element selector  specificity 0,0,0,1 */
+.note { color: #42d9f5; }   /* class selector    specificity 0,0,1,0 */
+#msg  { color: #9b7bff; }   /* ID selector       specificity 0,1,0,0 */
